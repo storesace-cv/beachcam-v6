@@ -9,14 +9,14 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-md hover:shadow-lg",
-        destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-        outline: "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
-        secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80 shadow-md hover:shadow-lg",
+        default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[var(--shadow-3d)] hover:shadow-[var(--shadow-3d-hover)] hover:scale-[1.02] active:scale-[0.98]",
+        destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90 shadow-[var(--shadow-3d)] hover:shadow-[var(--shadow-3d-hover)]",
+        outline: "border border-input bg-background hover:bg-accent hover:text-accent-foreground shadow-[var(--shadow-3d)] hover:shadow-[var(--shadow-3d-hover)]",
+        secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80 shadow-[var(--shadow-3d)] hover:shadow-[var(--shadow-3d-hover)] hover:scale-[1.02] active:scale-[0.98]",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        hero: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[var(--shadow-smooth)] hover:shadow-xl hover:scale-105",
-        glass: "backdrop-blur-md bg-[var(--glass-bg)] border border-[var(--glass-border)] text-foreground hover:bg-[var(--glass-bg)] hover:border-primary/50 shadow-[var(--shadow-glass)]",
+        hero: "backdrop-blur-md bg-white/10 text-white border border-white/20 hover:bg-white/20 hover:border-white/30 shadow-[var(--shadow-glass-3d)] hover:shadow-[var(--shadow-3d-hover)] hover:scale-105 active:scale-95",
+        glass: "backdrop-blur-md bg-[var(--glass-bg)] border border-[var(--glass-border)] text-foreground hover:bg-[var(--glass-surf-bg)] hover:border-primary/50 shadow-[var(--shadow-glass-3d)] hover:shadow-[var(--shadow-3d-hover)] hover:scale-[1.02] active:scale-[0.98]",
       },
       size: {
         default: "h-10 px-4 py-2",

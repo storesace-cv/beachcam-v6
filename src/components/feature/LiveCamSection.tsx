@@ -23,7 +23,7 @@ export const LiveCameraSection = ({
             <div className="relative w-full" style={{
             paddingBottom: "56.25%"
           }}>
-              <iframe className="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/x0qPvQ18Z8A" title={altText} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
+              <iframe className="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/live_stream?channel=UCIo1_w1NQuNxm3_s3Ii_ycg" frameBorder="0" title={altText} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
             </div>
             
             <div className="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-medium flex items-center space-x-2">

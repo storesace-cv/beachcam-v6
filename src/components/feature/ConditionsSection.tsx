@@ -6,9 +6,26 @@ interface SurfConditionsSectionProps {
   title: string;
   description: string;
   ctaText: string;
+  ctaSubtext: string;
+  waves: string;
+  wavesLabel: string;
+  wavesHeight: string;
+  wavesPeriod: string;
+  wind: string;
+  windLabel: string;
+  windValue: string;
+  windStatus: string;
+  temperature: string;
+  temperatureLabel: string;
+  temperatureValue: string;
+  temperatureWater: string;
+  visibility: string;
+  visibilityLabel: string;
+  visibilityValue: string;
+  visibilityStatus: string;
 }
 
-export const SurfConditionsSection = ({ title, description, ctaText }: SurfConditionsSectionProps) => {
+export const SurfConditionsSection = ({ title, description, ctaText, ctaSubtext, waves, wavesLabel, wavesHeight, wavesPeriod, wind, windLabel, windValue, windStatus, temperature, temperatureLabel, temperatureValue, temperatureWater, visibility, visibilityLabel, visibilityValue, visibilityStatus }: SurfConditionsSectionProps) => {
   return (
     <section id="conditions" className="py-16 md:py-24 bg-gradient-to-br from-[#0077B6] via-[#0088CC] to-[#00B4D8] relative overflow-hidden">
       {/* Background decoration */}
@@ -30,34 +47,34 @@ export const SurfConditionsSection = ({ title, description, ctaText }: SurfCondi
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-12">
           <div className="bg-white/15 backdrop-blur-md rounded-2xl p-6 border border-white/25 hover:bg-white/20 hover:border-white/35 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
             <Waves className="h-8 w-8 text-white mb-4" />
-            <h3 className="text-lg font-bebas text-white tracking-wide mb-1">Ondas</h3>
-            <p className="text-sm text-white/70 mb-4 font-oswald">Altura e período</p>
-            <p className="text-2xl font-bebas font-bold text-white">1.5-2.5m</p>
-            <p className="text-sm text-white/80 font-inter">Período: 10-14s</p>
+            <h3 className="text-lg font-bebas text-white tracking-wide mb-1">{waves}</h3>
+            <p className="text-sm text-white/70 mb-4 font-oswald">{wavesLabel}</p>
+            <p className="text-2xl font-bebas font-bold text-white">{wavesHeight}</p>
+            <p className="text-sm text-white/80 font-inter">{wavesPeriod}</p>
           </div>
 
           <div className="bg-white/15 backdrop-blur-md rounded-2xl p-6 border border-white/25 hover:bg-white/20 hover:border-white/35 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
             <Wind className="h-8 w-8 text-white mb-4" />
-            <h3 className="text-lg font-bebas text-white tracking-wide mb-1">Vento</h3>
-            <p className="text-sm text-white/70 mb-4 font-oswald">Direção e velocidade</p>
-            <p className="text-2xl font-bebas font-bold text-white">SE 15km/h</p>
-            <p className="text-sm text-white/80 font-inter">Offshore ideal</p>
+            <h3 className="text-lg font-bebas text-white tracking-wide mb-1">{wind}</h3>
+            <p className="text-sm text-white/70 mb-4 font-oswald">{windLabel}</p>
+            <p className="text-2xl font-bebas font-bold text-white">{windValue}</p>
+            <p className="text-sm text-white/80 font-inter">{windStatus}</p>
           </div>
 
           <div className="bg-white/15 backdrop-blur-md rounded-2xl p-6 border border-white/25 hover:bg-white/20 hover:border-white/35 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
             <Thermometer className="h-8 w-8 text-white mb-4" />
-            <h3 className="text-lg font-bebas text-white tracking-wide mb-1">Temperatura</h3>
-            <p className="text-sm text-white/70 mb-4 font-oswald">Água e ar</p>
-            <p className="text-2xl font-bebas font-bold text-white">24°C</p>
-            <p className="text-sm text-white/80 font-inter">Água: 22°C</p>
+            <h3 className="text-lg font-bebas text-white tracking-wide mb-1">{temperature}</h3>
+            <p className="text-sm text-white/70 mb-4 font-oswald">{temperatureLabel}</p>
+            <p className="text-2xl font-bebas font-bold text-white">{temperatureValue}</p>
+            <p className="text-sm text-white/80 font-inter">{temperatureWater}</p>
           </div>
 
           <div className="bg-white/15 backdrop-blur-md rounded-2xl p-6 border border-white/25 hover:bg-white/20 hover:border-white/35 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
             <Eye className="h-8 w-8 text-white mb-4" />
-            <h3 className="text-lg font-bebas text-white tracking-wide mb-1">Visibilidade</h3>
-            <p className="text-sm text-white/70 mb-4 font-oswald">Condições atuais</p>
-            <p className="text-2xl font-bebas font-bold text-white">Excelente</p>
-            <p className="text-sm text-white/80 font-inter">Céu limpo</p>
+            <h3 className="text-lg font-bebas text-white tracking-wide mb-1">{visibility}</h3>
+            <p className="text-sm text-white/70 mb-4 font-oswald">{visibilityLabel}</p>
+            <p className="text-2xl font-bebas font-bold text-white">{visibilityValue}</p>
+            <p className="text-sm text-white/80 font-inter">{visibilityStatus}</p>
           </div>
         </div>
 
@@ -79,7 +96,7 @@ export const SurfConditionsSection = ({ title, description, ctaText }: SurfCondi
             </a>
           </Button>
           <p className="text-sm text-white/80 mt-4 font-inter">
-            Previsão detalhada e dados em tempo real
+            {ctaSubtext}
           </p>
         </div>
       </div>
