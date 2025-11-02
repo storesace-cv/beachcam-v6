@@ -4,9 +4,17 @@ import { MapPin, Users, Award } from "lucide-react";
 interface AboutSectionProps {
   title: string;
   description: string;
+  surfDaysLabel: string;
+  waveSizeLabel: string;
+  locationTitle: string;
+  locationDescription: string;
+  communityTitle: string;
+  communityDescription: string;
+  wavesTitle: string;
+  wavesDescription: string;
 }
 
-export const AboutSection = ({ title, description }: AboutSectionProps) => {
+export const AboutSection = ({ title, description, surfDaysLabel, waveSizeLabel, locationTitle, locationDescription, communityTitle, communityDescription, wavesTitle, wavesDescription }: AboutSectionProps) => {
   return (
     <section id="about" className="py-16 md:py-24 bg-gradient-to-br from-[#0077B6] via-[#0088CC] to-[#00B4D8] relative overflow-hidden">
       {/* Background decoration */}
@@ -28,11 +36,11 @@ export const AboutSection = ({ title, description }: AboutSectionProps) => {
             <div className="grid grid-cols-2 gap-6 mt-8">
               <div className="text-center bg-white/15 backdrop-blur-md rounded-2xl p-4 border border-white/25">
                 <div className="text-3xl font-bebas font-bold text-white mb-2">300+</div>
-                <div className="text-white/80 font-oswald text-sm">Dias de Surf/Ano</div>
+                <div className="text-white/80 font-oswald text-sm">{surfDaysLabel}</div>
               </div>
               <div className="text-center bg-white/15 backdrop-blur-md rounded-2xl p-4 border border-white/25">
                 <div className="text-3xl font-bebas font-bold text-white mb-2">2-8ft</div>
-                <div className="text-white/80 font-oswald text-sm">Tamanho das Ondas</div>
+                <div className="text-white/80 font-oswald text-sm">{waveSizeLabel}</div>
               </div>
             </div>
           </div>
@@ -44,9 +52,9 @@ export const AboutSection = ({ title, description }: AboutSectionProps) => {
                   <MapPin className="h-6 w-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bebas font-bold mb-2 text-white tracking-wide">Localização Perfeita</h3>
+                  <h3 className="text-xl font-bebas font-bold mb-2 text-white tracking-wide">{locationTitle}</h3>
                   <p className="text-white/80 font-inter">
-                    120km ao sul de Luanda, oferecendo ondas consistentes durante todo o ano.
+                    {locationDescription}
                   </p>
                 </div>
               </div>
@@ -58,9 +66,9 @@ export const AboutSection = ({ title, description }: AboutSectionProps) => {
                   <Users className="h-6 w-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bebas font-bold mb-2 text-white tracking-wide">Comunidade Global</h3>
+                  <h3 className="text-xl font-bebas font-bold mb-2 text-white tracking-wide">{communityTitle}</h3>
                   <p className="text-white/80 font-inter">
-                    Surfistas de todo o mundo visitam Cabo Ledo para surfar ondas de classe mundial.
+                    {communityDescription}
                   </p>
                 </div>
               </div>
@@ -72,9 +80,9 @@ export const AboutSection = ({ title, description }: AboutSectionProps) => {
                   <Award className="h-6 w-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bebas font-bold mb-2 text-white tracking-wide">Ondas Premium</h3>
+                  <h3 className="text-xl font-bebas font-bold mb-2 text-white tracking-wide">{wavesTitle}</h3>
                   <p className="text-white/80 font-inter">
-                    Point breaks e beach breaks de qualidade para todos os níveis de experiência.
+                    {wavesDescription}
                   </p>
                 </div>
               </div>

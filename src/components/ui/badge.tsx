@@ -4,14 +4,15 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const badgeVariants = cva(
-  "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",
+  "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2",
   {
     variants: {
       variant: {
-        default: "border-transparent bg-primary text-primary-foreground hover:bg-primary/80",
-        secondary: "border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        destructive: "border-transparent bg-destructive text-destructive-foreground hover:bg-destructive/80",
-        outline: "text-foreground",
+        default: "border-transparent bg-primary text-primary-foreground hover:bg-primary/80 shadow-[var(--shadow-3d)] hover:shadow-[var(--shadow-3d-hover)] hover:scale-105",
+        secondary: "border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 shadow-[var(--shadow-3d)] hover:shadow-[var(--shadow-3d-hover)] hover:scale-105",
+        destructive: "border-transparent bg-destructive text-destructive-foreground hover:bg-destructive/80 shadow-[var(--shadow-3d)] hover:shadow-[var(--shadow-3d-hover)] hover:scale-105",
+        outline: "text-foreground border-border shadow-[var(--shadow-3d)]",
+        glass: "backdrop-blur-md bg-white/15 border-white/25 text-white shadow-[var(--shadow-glass-3d)] hover:bg-white/25 hover:border-white/35 hover:scale-105",
       },
     },
     defaultVariants: {

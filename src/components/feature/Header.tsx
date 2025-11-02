@@ -19,9 +19,15 @@ const languages = [
 interface HeaderProps {
   currentLang: string;
   onLanguageChange: (lang: string) => void;
+  menuCamera: string;
+  menuConditions: string;
+  menuSurfguru: string;
+  menuAbout: string;
+  menuCommunity: string;
+  youtubeButton: string;
 }
 
-export const Header = ({ currentLang, onLanguageChange }: HeaderProps) => {
+export const Header = ({ currentLang, onLanguageChange, menuCamera, menuConditions, menuSurfguru, menuAbout, menuCommunity, youtubeButton }: HeaderProps) => {
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
@@ -78,7 +84,7 @@ export const Header = ({ currentLang, onLanguageChange }: HeaderProps) => {
               onClick={() => scrollToSection("camera")}
               className={isScrolled ? "" : "text-white hover:text-white"}
             >
-              Câmera Ao Vivo
+              {menuCamera}
             </Button>
             <Button
               variant="ghost"
@@ -86,7 +92,7 @@ export const Header = ({ currentLang, onLanguageChange }: HeaderProps) => {
               onClick={() => scrollToSection("conditions")}
               className={isScrolled ? "" : "text-white hover:text-white"}
             >
-              Condições
+              {menuConditions}
             </Button>
             <Button
               variant="ghost"
@@ -94,7 +100,7 @@ export const Header = ({ currentLang, onLanguageChange }: HeaderProps) => {
               onClick={() => scrollToSection("surfguru")}
               className={isScrolled ? "" : "text-white hover:text-white"}
             >
-              Surfguru
+              {menuSurfguru}
             </Button>
             <Button
               variant="ghost"
@@ -102,7 +108,7 @@ export const Header = ({ currentLang, onLanguageChange }: HeaderProps) => {
               onClick={() => scrollToSection("about")}
               className={isScrolled ? "" : "text-white hover:text-white"}
             >
-              Sobre
+              {menuAbout}
             </Button>
             <Button
               variant="ghost"
@@ -110,7 +116,7 @@ export const Header = ({ currentLang, onLanguageChange }: HeaderProps) => {
               onClick={() => scrollToSection("community")}
               className={isScrolled ? "" : "text-white hover:text-white"}
             >
-              Comunidade
+              {menuCommunity}
             </Button>
           </nav>
 
@@ -154,7 +160,7 @@ export const Header = ({ currentLang, onLanguageChange }: HeaderProps) => {
                 rel="noopener noreferrer"
               >
                 <Youtube className="h-4 w-4" />
-                <span className="hidden md:inline ml-1">Ver no YouTube</span>
+                <span className="hidden md:inline ml-1">{youtubeButton}</span>
               </a>
             </Button>
           </div>

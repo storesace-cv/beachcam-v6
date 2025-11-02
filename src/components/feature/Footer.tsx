@@ -1,4 +1,15 @@
-export const Footer = () => {
+interface FooterProps {
+  description: string;
+  quickLinks: string;
+  menuCamera: string;
+  menuConditions: string;
+  menuAbout: string;
+  menuCommunity: string;
+  contactTitle: string;
+  copyright: string;
+}
+
+export const Footer = ({ description, quickLinks, menuCamera, menuConditions, menuAbout, menuCommunity, contactTitle, copyright }: FooterProps) => {
   return (
     <footer className="bg-gray-900 text-white py-8 md:py-12">
       <div className="container mx-auto px-4">
@@ -26,38 +37,38 @@ export const Footer = () => {
               </div>
             </div>
             <p className="text-sm text-gray-400">
-              O seu portal para as melhores ondas de Angola. Acompanhe as condições em tempo real e junte-se à nossa comunidade de surfistas.
+              {description}
             </p>
           </div>
           
           <div>
-            <h3 className="font-bold text-lg mb-3">Links Rápidos</h3>
+            <h3 className="font-bold text-lg mb-3">{quickLinks}</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <a href="#camera" className="text-gray-400 hover:text-white transition-colors">
-                  Câmera Ao Vivo
+                  {menuCamera}
                 </a>
               </li>
               <li>
                 <a href="#conditions" className="text-gray-400 hover:text-white transition-colors">
-                  Condições
+                  {menuConditions}
                 </a>
               </li>
               <li>
                 <a href="#about" className="text-gray-400 hover:text-white transition-colors">
-                  Sobre
+                  {menuAbout}
                 </a>
               </li>
               <li>
                 <a href="#community" className="text-gray-400 hover:text-white transition-colors">
-                  Comunidade
+                  {menuCommunity}
                 </a>
               </li>
             </ul>
           </div>
           
           <div>
-            <h3 className="font-bold text-lg mb-3">Contacto</h3>
+            <h3 className="font-bold text-lg mb-3">{contactTitle}</h3>
             <ul className="space-y-2 text-sm text-gray-400">
               <li>Cabo Ledo, Angola</li>
               <li>120km ao sul de Luanda</li>
@@ -67,7 +78,7 @@ export const Footer = () => {
         </div>
         
         <div className="border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
-          <p>&copy; {new Date().getFullYear()} Jorge Peixinho & Carpe Diem. Todos os direitos reservados.</p>
+          <p>&copy; {new Date().getFullYear()} Jorge Peixinho & Carpe Diem. {copyright}</p>
           <p className="mt-2">
             Business with Brains | <a href="https://bwb.pt" target="_blank" rel="noopener noreferrer" className="hover:text-cyan-400 transition-colors">bwb.pt</a>
           </p>
